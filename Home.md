@@ -1,9 +1,11 @@
 Welcome to the shoes4 wiki!
 This is a great place to get started with shoes4. 
 
+# What is shoes4?
+General explanation with links to shoes. Also the idea with the top layer and the native gui layer which should be interchangeable and we're currently working with SWT.
+
 # Installing Shoes4
 link to README/recap README
-
 
 # Getting started with contributing to shoes4
 
