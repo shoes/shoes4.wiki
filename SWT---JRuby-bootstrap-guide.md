@@ -13,8 +13,7 @@ can use Ruby. This little guide intend to bootstrap you at SWT programing with J
 This guide uses JRuby 1.6.7.2
 
 ### Get the swt gem
-In order to use SWT, you need to require it. An easy way to do it is to install the [swt gem](https://github.com/danlucraft/swt)
-, created by danlucraft.
+In order to use SWT, you need to require it. An easy way to do it is to install the [swt gem](https://github.com/danlucraft/swt), created by danlucraft.
 
     $ gem install swt
 
