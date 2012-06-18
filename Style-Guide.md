@@ -1,4 +1,4 @@
-The Shoes 4 project does not have a strict style guide. An extra parenthesis here or there never hurt anyone. Nor did the lack thereof. Still, there are a few guidelines we try to follow. You can help make the code easier to read by following these guidelines whenever they are convenient.
+The Shoes 4 project does not have a tightly-laced style guide. Some kids like to crisscross their laces. Others like straight lines. Some people prefer double knots or puffy tongues or high heels. Still, there are a few guidelines we try to follow. You can help make the code easier to read by following these guidelines whenever they feel comfortable on your feet.
 
 ## Use Ruby notation for methods coming from Java
 
