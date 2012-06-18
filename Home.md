@@ -15,6 +15,9 @@ Issues/samples
 ## Project Structure
 descriptions of folders and their purpose
 
+## Style Guide
+Shoes 4 has a comfortably-fitting [[style guide]]. While it is not laced *too* tightly, it might help you get your footing.
+
 ## Get your changes merged
 early pull requests/issues discussions etc.
 
