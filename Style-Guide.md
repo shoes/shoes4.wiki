@@ -5,6 +5,8 @@ The Shoes 4 project does not have a tightly-laced style guide. Some kids like to
 JRuby allows the use of Java-style notation for methods called on Java objects. We prefer a Ruby-style notation. Please use
 
 - `object.add_paint_listener block` instead of `object.addPaintListener(block)`
-- `composite.layout` instead of `composite.getLayout`
-- `composite.layout = flow` instead of `composite.setLayout(flow)`
+- `composite.background` instead of `composite.getBackground`
+- `composite.background = color` instead of `composite.setBackground(color)`
 - `button.disposed?` instead of `button.isDisposed`
+
+**NOTE:** Using Ruby notation sometimes produces surprising results. For example, Swt::Widgets::Composite objects have `#getLayout` and `#setLayout` methods. However, they also have a `#layout` method. This means that `composite.layout` is **not** the same method as `composite.getLayout`.
