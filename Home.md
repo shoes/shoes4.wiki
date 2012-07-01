@@ -5,7 +5,7 @@ This is a great place to get started with shoes4.
 General explanation with links to shoes. Also the idea with the top layer and the native gui layer which should be interchangeable and we're currently working with SWT.
 
 # Installing Shoes4
-link to README/recap README
+You should check out the [README](https://github.com/shoes/shoes4/blob/master/README.md) for up to date information about how to install Shoes4 on your machine and what dependencies are needed.
 
 # Getting started with contributing to shoes4
 
