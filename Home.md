@@ -42,8 +42,10 @@ Don't be afraid to make an early pull request with an incomplete implementation!
 # Resources
 This section is meant to help you with some resources regarding some of the main technologies used in the development of shoes 4.
 
-## JRUBY
-we use JRuby and...
+## JRuby
+Currently we are using JRuby for the development of shoes4 as it is cross-platform compatible and gives us access to a large eco system of cross-platform compatible GUI frameworks. You can find more information about JRuby at their [homepage](http://jruby.org/).
+
+As we call a lot of Java methods [this guide about calling Java from Ruby](https://github.com/jruby/jruby/wiki/CallingJavaFromJRuby) is really helpful! JRuby makes the integration with java really nice and seamless, you can call java methods as if they were Ruby methods - yay! :-) 
 
 ## SWT
 * [SWT + JRuby bootstrap guide](https://github.com/shoes/shoes4/wiki/SWT---JRuby-bootstrap-guide)
