@@ -35,7 +35,9 @@ The general directory structure of shoes4 is as follows:
 Shoes 4 has a comfortably-fitting [[style guide]]. While it is not laced *too* tightly, it might help you get your footing.
 
 ## Get your changes merged
-early pull requests/issues discussions etc.
+If you work on something, please let us know! Make a comment on an issue you are currently working or if you are working on a new implementation please open an appropriate issue so we have a place for discussion and people don't end up implementing the same thing twice!
+
+Don't be afraid to make an early pull request with an incomplete implementation! This is great for discussions, receiving feedback and helping each other!
 
 # Resources
 This section is meant to help you with some resources regarding some of the main technologies used in the development of shoes 4.
