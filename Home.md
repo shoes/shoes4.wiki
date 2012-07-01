@@ -51,4 +51,4 @@ As we call a lot of Java methods [this guide about calling Java from Ruby](https
 * [SWT + JRuby bootstrap guide](https://github.com/shoes/shoes4/wiki/SWT---JRuby-bootstrap-guide)
 
 ## RSpec
-We use RSpec for TDD...
+RSpec is the testing framework of our choice, you can check out their [documentation](https://www.relishapp.com/rspec/). RSpec is really descriptive so you could also go ahead and check out specs/ directory in order to get a feel for RSpec.
