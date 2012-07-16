@@ -11,7 +11,8 @@ shoes4 aims at nailing down the shoes DSL/API and making the backend configurabl
 You should check out the [README](https://github.com/shoes/shoes4/blob/master/README.md) for up to date information about how to install Shoes4 on your machine and what dependencies are needed.
 
 # Getting started with contributing to shoes4
-You want to help out with the development of shoes4? Great! Let's get you started!
+You want to help out with the development of shoes4? Great! You can start off by having a look at this tutorial on [davorb's blog](http://blog.davor.se/blog/2012/07/16/contributing-to-shoes4/).
+
 ## What to work on
 You can always check out our [open issues](https://github.com/shoes/shoes4/issues?state=open) and see if you can contribute either by implementing something, discussing something or testing something. Everything helps and every help is highly appreciated!
 
