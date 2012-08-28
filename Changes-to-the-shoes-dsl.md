@@ -1,0 +1,16 @@
+The Shoes DSL is wonderful, but it does have some quirks. In Shoes 4, we are making changes to the DSL where necessary for clarity and consistency, and even to add features!
+
+Here's a summary of the changes to the Shoes DSL in Shoes 4
+
+<table>
+  <tr>
+    <th>Feature</th>
+    <th>Shoes 3</th>
+    <th>Shoes 4</th></tr>
+  <tr>
+    <td>out-of-bounds rgb colors</td>
+    <td>Wraps values, so that 256 is equivalent to 1, and -1 is equivalent to 255. Likewise, 1.1 is equivalent to 0.1, and -0.1 is equivalent to 0.9.</td>
+    <td>Uses the closest valid value, so that 256 is equivalent to 255, and -1 is equivalent to 0. Likewise, 1.1 is equivalent to 1.0, and -0.1 is equivalent to 0.0.</td>
+  </tr>
+  
+</table>
