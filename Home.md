@@ -2,10 +2,19 @@ Welcome to the shoes4 wiki!
 This is a great place to get started with shoes4. 
 
 # What is shoes4?
-shoes4 is the new version of the shoes DSL (Domain Specific Language) for writing GUI applications in ruby. shoes4 is rethinking the way shoes works, from an implementation point of view. The DSL itself however should stay intact as shooooesers all over the planet love it as it is. The shoes DSL is pretty simple which is the main reason for its beauty. Also cross-platform compatibility is at the heart of goals for shoes. For further information you can check out the [homepage](http://shoesrb.com/), an awesome talk by Steve Klabnik called [the return of shoes](http://www.youtube.com/watch?v=Itqsw55rvc0) and a talk by Tobias Pfeiffer called [An Introduction to Shoes](https://pragtob.wordpress.com/2012/07/06/an-introduction-to-shoes/). Also don't forget to have a look at the most famous shoes application [hacketyhack](http://hackety.com/).
+shoes4 is the new version of the shoes DSL (Domain Specific Language) for writing GUI applications in ruby. shoes4 is rethinking the way shoes works, from an implementation point of view. The DSL itself however should stay intact as shooooesers all over the planet love it as it is. The shoes DSL is pretty simple which is the main reason for its beauty. Also cross-platform compatibility is at the heart of goals for shoes. For further information you can check out the [homepage](http://shoesrb.com/), an awesome talk by Steve Klabnik called [the return of shoes](http://www.youtube.com/watch?v=Itqsw55rvc0) and a talk by Tobias Pfeiffer called [An Introduction to Shoes](https://pragtob.wordpress.com/2012/07/06/an-introduction-to-shoes/). Also don't forget to have a look at the most famous shoes application [Hackety Hack](http://hackety.com/).
 
-So what is different about shoes4?
-shoes4 aims at nailing down the shoes DSL/API and making the backend configurable. So for now our backend for the GUI implementation is [SWT](http://www.eclipse.org/swt/)(Standard Widget Toolkit), but we want there to possibly be more backends for shoes. Maybe Qt, maybe GTK - you name it! There have been lots of different flavors of shoes before, but this is an effort to concentrate on one project to make shoes shine again!
+## So what is different about shoes4?
+
+The goals of shoes4 are
+
+* to be almost-fully-compatible with Shoes 3
+* to make [[changes to the Shoes DSL]] in those few cases where it isn't already as wonderful as it could be
+* to separate the DSL from the graphical implementation, so that multiple implementations can "plug in" to the same DSL
+* to establish a "shoes spec" suite of specifications. Any implementation should be able to run the spec suite to verify that `it_behaves_like :shoes`. The spec suite also makes hacking on shoes4 easier, because it tells you if your changes have broken anything else.
+* to run in a normal Ruby environment, rather than embedding its own customized Ruby
+
+The reference implementation for shoes4 is [SWT](http://www.eclipse.org/swt/)(Standard Widget Toolkit), which runs on [JRuby](http://jruby.org/). However, we want there to be multiple backends for shoes -- maybe Qt, maybe GTK -- you name it! There have been different flavors of shoes before, but shoes4 aims to establish a shared DSL and a shared spec suite, so that the implementations can be more or less interchangeable.
 
 # Installing shoes4
 You should check out the [README](https://github.com/shoes/shoes4/blob/master/README.md) for up to date information about how to install Shoes4 on your machine and what dependencies are needed.
