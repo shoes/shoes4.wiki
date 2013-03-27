@@ -1,0 +1,3 @@
+* Take care of the layout manager so layouting with stacks/flows and all the offsets works as in the old shoes3
+* Take care of packaging, that is a separate project furoshiki (https://github.com/shoes/furoshiki), which shall be used to package shoes apps with all required dependencies for all major operating systems. This should be done in a way, that people without any installation of Ruby or even Java can run shoes4 applications from a single package.
+* Check what features hacketyhack (https://github.com/hacketyhack/hacketyhack) requires and implement them as far as possible.
