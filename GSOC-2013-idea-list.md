@@ -8,7 +8,7 @@
 
 ## Other backends
 
-* **Develop a shoes backend using a different graphics toolkit.** Currently, we are implementing a "reference" backend in JRuby and SWT, but Shoes 4 is designed to support multiple, pluggable backends. Some preliminary work has been done on a [Qt backend](https://github.com/wasnotrice/shoes-qt). There is also lots of working GTK code in [green_shoes](https://github.com/ashbb/green_shoes) and [Shoes 3](https://github.com/shoes/shoes) that needs to be adapted to the Shoes 4 architecture.
+* **Develop a shoes backend using a different graphics toolkit.** Currently, we are implementing a "reference" backend in JRuby and SWT, but Shoes 4 is designed to support multiple, pluggable backends. Having multiple backends available makes Shoes a more viable solution for many projects. Some preliminary work has been done on a [Qt backend](https://github.com/wasnotrice/shoes-qt). There is also lots of working GTK code in [green_shoes](https://github.com/ashbb/green_shoes) and [Shoes 3](https://github.com/shoes/shoes) that needs to be adapted to the Shoes 4 architecture.
 
 ## App packaging
 
