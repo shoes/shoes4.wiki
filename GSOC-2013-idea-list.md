@@ -1,10 +1,10 @@
 ## SWT backend
 
-* **Polish the layout manager.** Currently, layout works more-or-less as in Shoes 3. There are major and minor differences to iron out. Layout should match the old shoes3 for all of our example apps. Requires Ruby and reading Java code/documentation.
+* **Polish the layout manager.** Currently, layout works more-or-less as in Shoes 3. There are major and minor differences to iron out. Layout should match the old shoes3 for all of our example apps. Requires Ruby and reading Java code/documentation. May require reading some C-ruby code.
 
 ## Hackety Hack
 
-* **Build out Shoes 4 support for Hackety Hack.** Itemize the features that [Hackety Hack](https://github.com/hacketyhack/hacketyhack) requires, develop an implementation plan, and implement them as far as possible.
+* **Build out Shoes 4 support for Hackety Hack.** Itemize the features that [Hackety Hack](https://github.com/hacketyhack/hacketyhack) requires, develop an implementation plan, and implement them as far as possible. Requires Ruby.
 
 ## Other backends
 
