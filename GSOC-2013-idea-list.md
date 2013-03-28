@@ -14,5 +14,9 @@
 
 * **Design and implement an app packager for Linux and/or Windows.** Packaging exists for OS X apps, but we need Windows and Linux packaging to complement the existing OS X app packager. Packaging should be implemented in the [furoshiki gem](https://github.com/shoes/furoshiki), which will be used to package shoes apps, along with all required dependencies, for all major operating systems. This will enable a Shoes app to be packaged as a standalone package for OS X, Linux, and Windows. Users will not have to install any dependencies to run a packaged Shoes app. It may be possible to build upon the work done in [Releasy](https://github.com/Spooner/releasy/). Requires Ruby.
 
+## Bloopsaphone for Shoes 4
+
+The original Shoes contained several sub-projects to play around with and be creative with. One of them is a music engine called Bloopsaphone. It is written in C, so to work on the JVM an FFI integration layer would need to be added, or it could be ported to pure Ruby. Requires Ruby and reading/packaging C code.
+
 # Other ideas
 If you need more information or would like to discuss these or other ideas, please get in touch with us through the mailing list ([shoes@librelist.com](http://librelist.com/browser/shoes/)) or by visiting or IRC channel **#shoes** on [freenode](http://freenode.net/).
