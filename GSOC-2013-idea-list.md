@@ -1,3 +1,5 @@
+If you need more information or would like to discuss these or other ideas, please get in touch with us through the mailing list ([shoes@librelist.com](http://librelist.com/browser/shoes/)) or by visiting or IRC channel **#shoes** on [freenode](http://freenode.net/).
+
 ## SWT backend
 
 * **Polish the layout manager.** Currently, layout works more-or-less as in Shoes 3. There are major and minor differences to iron out. Layout should match the old shoes3 for all of our example apps. Requires Ruby and reading Java code/documentation. May require reading some C-ruby code.
@@ -17,6 +19,3 @@
 ## Bloopsaphone for Shoes 4
 
 * The original Shoes contained several sub-projects to play around with and be creative with. One of them is a music engine called Bloopsaphone. It is written in C, so to work on the JVM an FFI integration layer would need to be added, or it could be ported to pure Ruby. Requires Ruby and reading/packaging C code.
-
-# Other ideas
-If you need more information or would like to discuss these or other ideas, please get in touch with us through the mailing list ([shoes@librelist.com](http://librelist.com/browser/shoes/)) or by visiting or IRC channel **#shoes** on [freenode](http://freenode.net/).
