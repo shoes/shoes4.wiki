@@ -1,4 +1,5 @@
 If you need more information or would like to discuss these or other ideas, please get in touch with us through the mailing list ([shoes@librelist.com](http://librelist.com/browser/shoes/)) or by visiting our IRC channel **#shoes** on [freenode](http://freenode.net/).
+A lot of communication and discussion also happens through the [github issues of shoes4](https://github.com/shoes/shoes4/issues). Plus you can have a look at the open issues when looking for further project ideas :-)
 
 ## SWT backend
 
