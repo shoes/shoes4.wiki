@@ -17,6 +17,11 @@ A lot of communication and discussion also happens through the [github issues of
 
 * **Design and implement an app packager for Linux and/or Windows.** Packaging exists for OS X apps, but we need Windows and Linux packaging to complement the existing OS X app packager. Packaging should be implemented in the [furoshiki gem](https://github.com/shoes/furoshiki), which will be used to package shoes apps, along with all required dependencies, for all major operating systems. This will enable a Shoes app to be packaged as a standalone package for OS X, Linux, and Windows. Users will not have to install any dependencies to run a packaged Shoes app. It may be possible to build upon the work done in [Releasy](https://github.com/Spooner/releasy/). Requires Ruby.
 
+## Video
+
+* Implement video handling in Shoes 4, so that playing a video clip in your Shoes app is as simple as diplaying an image or playing an audio file. Requires Ruby, evaluating Java video support libraries, integrating Java and JRuby.
+
+
 ## Bloopsaphone for Shoes 4
 
 * The original Shoes contained several sub-projects to play around with and be creative with. One of them is a music engine called Bloopsaphone. It is written in C, so to work on the JVM an FFI integration layer would need to be added, or it could be ported to pure Ruby. Requires Ruby and reading/packaging C code.
