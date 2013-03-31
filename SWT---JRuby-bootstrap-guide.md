@@ -95,8 +95,7 @@ Now, execute this with a `jruby -J-XstartOnFirstThread -rrubygems` and voilà!
 For the complete source code, here is the [gist](https://gist.github.com/2919089).
 
 ## Some resources
-SWT API: http://help.eclipse.org/indigo/index.jsp?topic=/org.eclipse.platform.doc.isv/reference/api/org/eclipse/swt/widgets/package-summary.html
-
-swt gem: https://github.com/danlucraft/swt
-
-Great tutorial (Java): http://www.vogella.com/articles/SWT/article.html#layout
+* [SWT Javadoc API documentation](http://help.eclipse.org/indigo/index.jsp?topic=/org.eclipse.platform.doc.isv/reference/api/org/eclipse/swt/widgets/package-summary.html)
+* [The SWT Gem](https://github.com/danlucraft/swt)
+* Great tutorial (Java): http://www.vogella.com/articles/SWT/article.html#layout
+* Book that can be read online at the publishers website : [SWT, The Standard Widget Toolkit, Volume 1](http://my.safaribooksonline.com/book/web-development/widgets/0321256638)
