@@ -1,12 +1,14 @@
-| Color                                                   | First Commit  | Backend             | Number of commits  | Remarks                  |
-|---------------------------------------------------------|-------------- |---------------------|------------------- |--------------------------|
-| [(Red) Shoes](https://github.com/shoes/shoes)           | Jul 29 2007   | Gtk / Cocoa / Win32 | 1824               | Original version by _why |
-| [Green Shoes](https://github.com/ashbb/green_shoes)     | Sep 12 2010   | Gtk2                | 373                |                          |
-| [Blue Shoes](https://github.com/hacketyhack/blue_shoes) | Oct 4 2010    | Qt                  | 23                 |                          |
-| [Brown Shoes](https://github.com/shoes/brown_shoes)     | Okt 5 2010    | SWT / Swing         | 1816               | Adaptation of Red Shoes  |
-| [Orange Shoes](https://github.com/ashbb/orange_shoes)   | Jan 4 2011    | HTML/Javascript     | 12                 |                          |
-| [Purple Shoes](https://github.com/ashbb/purple_shoes)   | Jan 19 2012   | SWT                 | 169                |                          |
-| [Shoes 4](https://github.com/shoes/shoes4)              | May 24 2012   | SWT (more to come)  | 623                | Pluggable GUI backends   |
+| Color                                                    | First Commit  | Backend              | Number of commits  | Remarks                             |
+|----------------------------------------------------------|---------------|----------------------|--------------------|-------------------------------------|
+| [(Red) Shoes](https://github.com/shoes/shoes)            | Jul 29 2007   | Gtk / Cocoa / Win32  | 1824               | Original version by _why            |
+| [Green Shoes](https://github.com/ashbb/green_shoes)      | Sep 12 2010   | Gtk2                 | 373                |                                     |
+| [Blue Shoes](https://github.com/hacketyhack/blue_shoes)  | Oct 4 2010    | Qt                   | 23                 |                                     |
+| [Brown Shoes](https://github.com/shoes/brown_shoes)      | Okt 5 2010    | SWT / Swing          | 1816               | Adaptation of Red Shoes             |
+| [Orange Shoes](https://github.com/ashbb/orange_shoes)    | Jan 4 2011    | HTML/Javascript      | 12                 |                                     |
+| [Purple Shoes](https://github.com/ashbb/purple_shoes)    | Jan 19 2012   | SWT                  | 169                |                                     |
+| [Black Shoes](https://github.com/wasnotrice/shoes-black) | Apr 30 2012   | HTML/Javascript      | 17                 | Completely in CoffeeScript, no Ruby |
+| [Shoes 4](https://github.com/shoes/shoes4)               | May 24 2012   | SWT                  | 623                |                                     |
+| White Shoes                                              |               | (none)               |                    | Mock/null-implementation            |
 
 There is a series of blog posts about the [Rainbow of Shoes](http://blog.shoesrb.com/tagged/Rainbowshoes) over on the [Shoes blog](http://blog.shoesrb.com).
 
