@@ -148,7 +148,18 @@ Shoes 4 aims for almost-complete-compatibility with Shoes 3, so this list of fea
     * Shoes::Background ✓
     * Shoes::Border ✓
 * Shoes::Search
+
+### Art
+
+Note that, in Shoes 3, only `Shoes::Shape` is an actual class
+
 * Shoes::Shape ✓
+* Shoes::Arc ✓
+* Shoes::Arrow
+* Shoes::Line ✓
+* Shoes::Oval ✓
+* Shoes::Rect ✓
+* Shoes::Star ✓
 
 
 ### Text
@@ -175,9 +186,9 @@ Shoes 4 aims for almost-complete-compatibility with Shoes 3, so this list of fea
 
 ### Timers
 
-    * Shoes::Animation ✓
-    * Shoes::Every
-    * Shoes::Timer
+* Shoes::Animation ✓
+* Shoes::Every
+* Shoes::Timer
 
 ## Colors ✓
 
@@ -188,12 +199,34 @@ Shoes 4 aims for almost-complete-compatibility with Shoes 3, so this list of fea
 
 ## Art
 
+### Elements
+
+* arc ✓
+* arrow
 * line ✓
 * oval ✓
-* arc ✓
 * rect ✓
-* star ✓
 * shape ✓
+* star ✓
+
+
+### Styles
+
+* cap
+* fill
+* nofill
+* nostroke
+* stroke
+* strokewidth
+
+
+### Actions
+
+* rotate
+* transform
+* translate
+
+
 
 ## Slots
 
