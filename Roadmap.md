@@ -151,7 +151,7 @@ Shoes 4 aims for almost-complete-compatibility with Shoes 3, so this list of fea
     * Shoes::Strong
     * Shoes::Sub
     * Shoes::Sup
-Shoes::TextBlock ✓
+* Shoes::TextBlock ✓
     * Shoes::Banner ✓
     * Shoes::Caption ✓
     * Shoes::Inscription ✓
@@ -159,10 +159,10 @@ Shoes::TextBlock ✓
     * Shoes::Subtitle ✓
     * Shoes::Tagline ✓
     * Shoes::Title ✓
-Shoes::Animation ✓
-Shoes::Every
-Shoes::Timer
-Shoes::Window
+* Shoes::Animation ✓
+* Shoes::Every
+* Shoes::Timer
+* Shoes::Window
 
 ## Colors ✓
 
