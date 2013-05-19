@@ -103,12 +103,16 @@ Shoes 4 aims for almost-complete-compatibility with Shoes 3, so this list of fea
 
 (nesting indicates inheritance)
 
+### Exceptions
+
 * Exception ✓
     * StandardError ✓
         * Shoes::ImageError
         * Shoes::InvalidModeError
         * Shoes::NotImplementedError
         * Shoes::SettingUp
+
+### Containers and friends
 
 * Shoes ✓
 * Shoes::Flow ✓
@@ -119,6 +123,11 @@ Shoes 4 aims for almost-complete-compatibility with Shoes 3, so this list of fea
 
 * Shoes::App ✓
     * Shoes::Dialog
+* Shoes::Window
+
+
+
+### Elements
 
 * Shoes::Canvas
 * Shoes::Color ✓
@@ -140,6 +149,10 @@ Shoes 4 aims for almost-complete-compatibility with Shoes 3, so this list of fea
     * Shoes::Border ✓
 * Shoes::Search
 * Shoes::Shape ✓
+
+
+### Text
+
 * Shoes::Text
     * Shoes::Code
     * Shoes::Del
@@ -159,10 +172,12 @@ Shoes 4 aims for almost-complete-compatibility with Shoes 3, so this list of fea
     * Shoes::Subtitle ✓
     * Shoes::Tagline ✓
     * Shoes::Title ✓
-* Shoes::Animation ✓
-* Shoes::Every
-* Shoes::Timer
-* Shoes::Window
+
+### Timers
+
+    * Shoes::Animation ✓
+    * Shoes::Every
+    * Shoes::Timer
 
 ## Colors ✓
 
