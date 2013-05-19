@@ -5,6 +5,27 @@ Shoes 4 aims for almost-complete-compatibility with Shoes 3, so this list of fea
 
 ## Built-in
 
+* Shoes::RELEASE_NAME
+* Shoes::RELEASE_ID
+* Shoes::REVISION
+* Shoes::FONTS
+* alert
+* ask
+* ask_color
+* ask_open_file
+* ask_save_file
+* ask_open_folder
+* ask_save_folder
+* confirm
+* debug
+* error
+* exit
+* font
+* gradient
+* gray
+* info
+* rgb (also available as Shoes.rgb)
+* warn
 
 ## App
 
@@ -113,6 +134,11 @@ Shoes 4 aims for almost-complete-compatibility with Shoes 3, so this list of fea
 * toggle
 * top
 * width
+
+## Traversing
+
+* contents
+* parent
 
 ## Patterns
 
