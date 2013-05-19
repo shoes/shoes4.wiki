@@ -101,6 +101,69 @@ Shoes 4 aims for almost-complete-compatibility with Shoes 3, so this list of fea
 
 ## Classes
 
+(nesting indicates inheritance)
+
+* Exception ✓
+    * StandardError ✓
+        * Shoes::ImageError
+        * Shoes::InvalidModeError
+        * Shoes::NotImplementedError
+        * Shoes::SettingUp
+
+* Shoes ✓
+* Shoes::Flow ✓
+* Shoes::Mask
+* Shoes::Stack ✓
+* Shoes::Widget
+    * Shoes::TurtleCanvas
+
+* Shoes::App ✓
+    * Shoes::Dialog
+
+* Shoes::Canvas
+* Shoes::Color ✓
+* Shoes::Download
+* Shoes::Effect
+* Shoes::Image ✓
+* Shoes::LinkUrl
+* Shoes::Mouse
+* Shoes::Button ✓
+* Shoes::Check ✓
+* Shoes::EditBox
+* Shoes::EditLine
+* Shoes::ListBox
+* Shoes::Progress
+* Shoes::Radio
+* Shoes::Slider
+* Shoes::Pattern (not sure if this is a superclass in Shoes 4)
+    * Shoes::Background ✓
+    * Shoes::Border ✓
+* Shoes::Search
+* Shoes::Shape ✓
+* Shoes::Text
+    * Shoes::Code
+    * Shoes::Del
+    * Shoes::Em
+    * Shoes::Ins
+    * Shoes::Link
+    * Shoes::LinkHover
+    * Shoes::Span
+    * Shoes::Strong
+    * Shoes::Sub
+    * Shoes::Sup
+Shoes::TextBlock ✓
+    * Shoes::Banner ✓
+    * Shoes::Caption ✓
+    * Shoes::Inscription ✓
+    * Shoes::Para ✓
+    * Shoes::Subtitle ✓
+    * Shoes::Tagline ✓
+    * Shoes::Title ✓
+Shoes::Animation ✓
+Shoes::Every
+Shoes::Timer
+Shoes::Window
+
 ## Colors ✓
 
 * full color list ✓
@@ -247,6 +310,12 @@ Shoes 4 aims for almost-complete-compatibility with Shoes 3, so this list of fea
 ## Styles
 
 * autoplay
+
+## Classes
+
+* Exception ✓
+    * StandardError ✓
+        * Shoes::VideoError
 
 ## DSL
 
