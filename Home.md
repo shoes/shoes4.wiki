@@ -1,5 +1,5 @@
 Welcome to the Shoes 4 wiki!
-This is a great place to get started with Shoes 4. 
+This is a great place to get started with Shoes 4. See the [[Roadmap]] for release details.
 
 # What is Shoes 4?
 Shoes 4 is the new version of the shoes DSL (Domain Specific Language) for writing GUI applications in ruby. Shoes 4 is rethinking the way shoes works, from an implementation point of view. The DSL itself however should stay intact as shooooesers all over the planet love it as it is. The shoes DSL is pretty simple which is the main reason for its beauty. Also cross-platform compatibility is at the heart of goals for shoes. For further information you can check out the [homepage](http://shoesrb.com/), an awesome talk by Steve Klabnik called [the return of shoes](http://www.youtube.com/watch?v=Itqsw55rvc0) and a talk by Tobias Pfeiffer called [An Introduction to Shoes](https://pragtob.wordpress.com/2012/07/06/an-introduction-to-shoes/). Also don't forget to have a look at the most famous shoes application [Hackety Hack](http://hackety.com/).
