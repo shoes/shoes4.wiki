@@ -75,6 +75,17 @@ Shoes 4 aims for almost-complete-compatibility with Shoes 3, so this list of fea
 * title
 * window
 
+### Events
+
+* click
+* finish
+* hover
+* keypress
+* leave
+* motion
+* release
+* start
+
 ## Patterns
 
 * gradient ✓
