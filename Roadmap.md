@@ -29,6 +29,18 @@ Shoes 4 aims for almost-complete-compatibility with Shoes 3, so this list of fea
 
 ## App
 
+* Shoes.app ✓
+* Shoes.APPS
+* clipboard
+* clipboard=
+* close
+* download
+* location
+* mouse
+* owner
+* started?
+* visit
+
 
 ## Styles
 
