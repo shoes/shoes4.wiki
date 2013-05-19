@@ -86,6 +86,14 @@ Shoes 4 aims for almost-complete-compatibility with Shoes 3, so this list of fea
 * release
 * start
 
+### Manipulation
+
+* append
+* after
+* before
+* clear
+* prepend
+
 ## Patterns
 
 * gradient ✓
