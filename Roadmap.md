@@ -94,6 +94,26 @@ Shoes 4 aims for almost-complete-compatibility with Shoes 3, so this list of fea
 * clear
 * prepend
 
+### Position
+
+* displace
+* gutter
+* height
+* hide
+* left
+* move
+* remove
+* scroll
+* scroll_height
+* scroll_max
+* scroll_top
+* scroll_top=
+* show
+* style
+* toggle
+* top
+* width
+
 ## Patterns
 
 * gradient ✓
