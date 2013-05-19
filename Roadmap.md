@@ -44,6 +44,59 @@ Shoes 4 aims for almost-complete-compatibility with Shoes 3, so this list of fea
 
 ## Styles
 
+* align
+* angle
+* attach
+* bottom
+* cap
+* center
+* change
+* checked
+* choose
+* click
+* curve
+* displace_left
+* displace_top
+* emphasis
+* family
+* fill
+* font
+* group
+* height
+* hidden
+* inner
+* items
+* justify
+* kerning
+* leading
+* margin
+* margin_bottom
+* margin_left
+* margin_right
+* margin_top
+* outer
+* points
+* right
+* rise
+* scroll
+* secret
+* size
+* state
+* stretch
+* strikecolor
+* strikethrough
+* stroke
+* strokewidth
+* text
+* top
+* undercolor
+* underline
+* variant
+* weight
+* width
+* wrap
+
+
 
 
 ## Classes
@@ -190,5 +243,13 @@ Shoes 4 aims for almost-complete-compatibility with Shoes 3, so this list of fea
 # shoes-4.0.0-rc1
 
 # shoes-4.1.0
+
+## Styles
+
+* autoplay
+
+## DSL
+
+### Elements
 
 * video
