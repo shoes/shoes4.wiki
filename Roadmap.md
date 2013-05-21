@@ -3,7 +3,7 @@ Shoes 4 aims for almost-complete-compatibility with Shoes 3, so this list of fea
 
 # shoes-4.0.0-alpha
 
-## Built-in
+## Built-in ✓
 
 * Shoes::VERSION ✓
 * alert ✓
@@ -16,7 +16,7 @@ Shoes 4 aims for almost-complete-compatibility with Shoes 3, so this list of fea
 * confirm ✓
 
 
-## App
+## App ✓
 
 * Shoes.app ✓
 * clipboard ✓
@@ -29,7 +29,7 @@ Shoes 4 aims for almost-complete-compatibility with Shoes 3, so this list of fea
 * visit ✓
 
 
-## Styles
+## Styles ✓
 
 * align ✓
 * angle ✓
@@ -65,7 +65,7 @@ Shoes 4 aims for almost-complete-compatibility with Shoes 3, so this list of fea
 * width ✓
 
 
-## Classes
+## Classes ✓
 
 (nesting indicates inheritance)
 
@@ -84,7 +84,7 @@ Shoes 4 aims for almost-complete-compatibility with Shoes 3, so this list of fea
 * Shoes::App ✓
 
 
-### Elements
+### Elements ✓
 
 * Shoes::Color ✓
 * Shoes::Download ✓
@@ -99,7 +99,7 @@ Shoes 4 aims for almost-complete-compatibility with Shoes 3, so this list of fea
 * Shoes::Background ✓
 * Shoes::Border ✓
 
-### Art
+### Art ✓
 
 Note that, in Shoes 3, only `Shoes::Shape` is an actual class
 
@@ -111,7 +111,7 @@ Note that, in Shoes 3, only `Shoes::Shape` is an actual class
 * Shoes::Star ✓
 
 
-### Text
+### Text ✓
 
 * Shoes::Text ✓
     * Shoes::Link ✓
@@ -125,7 +125,7 @@ Note that, in Shoes 3, only `Shoes::Shape` is an actual class
     * Shoes::Tagline ✓
     * Shoes::Title ✓
 
-### Timers
+### Timers ✓
 
 * Shoes::Animation ✓
 * Shoes::Timer ✓
@@ -137,9 +137,9 @@ Note that, in Shoes 3, only `Shoes::Shape` is an actual class
 * fill ✓
 * rgb ✓
 
-## Art
+## Art ✓
 
-### Elements
+### Elements ✓
 
 * arc ✓
 * line ✓
@@ -149,7 +149,7 @@ Note that, in Shoes 3, only `Shoes::Shape` is an actual class
 * star ✓
 
 
-### Styles
+### Styles ✓
 
 * cap ✓
 * fill ✓
@@ -159,19 +159,19 @@ Note that, in Shoes 3, only `Shoes::Shape` is an actual class
 * strokewidth ✓
 
 
-### Actions
+### Actions ✓
 
 * rotate ✓
 
 
-## Slots
+## Slots ✓
 
 * flow ✓
 * stack ✓
 
-## DSL
+## DSL ✓
 
-### Elements
+### Elements ✓
 
 * animate ✓
 * background ✓
@@ -207,7 +207,7 @@ Note that, in Shoes 3, only `Shoes::Shape` is an actual class
 * title ✓
 * window ✓
 
-### Events
+### Events ✓
 
 * click ✓
 * hover ✓
@@ -216,13 +216,13 @@ Note that, in Shoes 3, only `Shoes::Shape` is an actual class
 * motion ✓
 * release ✓
 
-### Manipulation
+### Manipulation ✓
 
 * append ✓
 * clear ✓
 * prepend ✓
 
-### Position
+### Position ✓
 
 * height ✓
 * hide ✓
@@ -237,12 +237,12 @@ Note that, in Shoes 3, only `Shoes::Shape` is an actual class
 * top ✓
 * width ✓
 
-## Traversing
+## Traversing ✓
 
 * contents ✓
 * parent ✓
 
-## Patterns
+## Patterns ✓
 
 * gradient ✓
 * image ✓
@@ -252,15 +252,15 @@ Note that, in Shoes 3, only `Shoes::Shape` is an actual class
 * update manual content
 * produce manual as HTML, for website ✓
 
-## Shoes Interfaces
+## Shoes Interfaces ✓
 
 * Shoes CLI ✓
 
-## Packaging
+## Packaging ✓
 
-### Packaging Apps
+### Packaging Apps ✓
 
-### Packaging Shoes
+### Packaging Shoes ✓
 
 * package Shoes as `.gem` ✓
 
