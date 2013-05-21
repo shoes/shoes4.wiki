@@ -5,6 +5,270 @@ Shoes 4 aims for almost-complete-compatibility with Shoes 3, so this list of fea
 
 ## Built-in
 
+* Shoes::VERSION ✓
+* alert ✓
+* ask ✓
+* ask_color ✓
+* ask_open_file ✓
+* ask_save_file ✓
+* ask_open_folder ✓
+* ask_save_folder ✓
+* confirm ✓
+
+
+## App
+
+* Shoes.app ✓
+* clipboard ✓
+* clipboard= ✓
+* download ✓
+* location ✓
+* mouse ✓
+* owner ✓
+* started? ✓
+* visit ✓
+
+
+## Styles
+
+* align ✓
+* angle ✓
+* cap ✓
+* change ✓
+* checked ✓
+* choose ✓
+* click ✓
+* curve ✓
+* fill ✓
+* height ✓
+* hidden ✓
+* inner ✓
+* items ✓
+* justify ✓
+* leading ✓
+* margin ✓
+* margin_bottom ✓
+* margin_left ✓
+* margin_right ✓
+* margin_top ✓
+* outer ✓
+* points ✓
+* right ✓
+* secret ✓
+* size ✓
+* stroke ✓
+* strokewidth ✓
+* text ✓
+* top ✓
+* undercolor ✓
+* underline ✓
+* width ✓
+
+
+## Classes
+
+(nesting indicates inheritance)
+
+### Exceptions
+
+* Exception ✓
+    * StandardError ✓
+
+
+### Containers and friends
+
+* Shoes ✓
+* Shoes::Flow ✓
+* Shoes::Stack ✓
+* Shoes::Widget ✓
+* Shoes::App ✓
+
+
+### Elements
+
+* Shoes::Color ✓
+* Shoes::Download ✓
+* Shoes::Image ✓
+* Shoes::Button ✓
+* Shoes::Check ✓
+* Shoes::EditBox ✓
+* Shoes::EditLine ✓
+* Shoes::ListBox ✓
+* Shoes::Progress ✓
+* Shoes::Radio ✓
+* Shoes::Background ✓
+* Shoes::Border ✓
+
+### Art
+
+Note that, in Shoes 3, only `Shoes::Shape` is an actual class
+
+* Shoes::Shape ✓
+* Shoes::Arc ✓
+* Shoes::Line ✓
+* Shoes::Oval ✓
+* Shoes::Rect ✓
+* Shoes::Star ✓
+
+
+### Text
+
+* Shoes::Text ✓
+    * Shoes::Link ✓
+
+* Shoes::TextBlock ✓
+    * Shoes::Banner ✓
+    * Shoes::Caption ✓
+    * Shoes::Inscription ✓
+    * Shoes::Para ✓
+    * Shoes::Subtitle ✓
+    * Shoes::Tagline ✓
+    * Shoes::Title ✓
+
+### Timers
+
+* Shoes::Animation ✓
+* Shoes::Timer ✓
+
+## Colors ✓
+
+* full color list ✓
+* stroke ✓
+* fill ✓
+* rgb ✓
+
+## Art
+
+### Elements
+
+* arc ✓
+* line ✓
+* oval ✓
+* rect ✓
+* shape ✓
+* star ✓
+
+
+### Styles
+
+* cap ✓
+* fill ✓
+* nofill ✓
+* nostroke ✓
+* stroke ✓
+* strokewidth ✓
+
+
+### Actions
+
+* rotate ✓
+
+
+## Slots
+
+* flow ✓
+* stack ✓
+
+## DSL
+
+### Elements
+
+* animate ✓
+* background ✓
+* banner ✓
+* border ✓
+* button ✓
+* caption ✓
+* check ✓
+* code ✓
+* del ✓
+* dialog ✓
+* edit_box ✓
+* edit_line ✓
+* em ✓
+* every ✓
+* flow ✓
+* image ✓
+* imagesize ✓
+* ins ✓
+* inscription ✓
+* link ✓
+* list_box ✓
+* progress ✓
+* para ✓
+* radio ✓
+* stack ✓
+* strong ✓
+* sub ✓
+* subtitle ✓
+* sup ✓
+* tagline ✓
+* timer ✓
+* title ✓
+* window ✓
+
+### Events
+
+* click ✓
+* hover ✓
+* keypress ✓
+* leave ✓
+* motion ✓
+* release ✓
+
+### Manipulation
+
+* append ✓
+* clear ✓
+* prepend ✓
+
+### Position
+
+* height ✓
+* hide ✓
+* left ✓
+* move ✓
+* remove ✓
+* scroll_topv ✓
+* scroll_top= ✓
+* show ✓
+* style ✓
+* toggle ✓
+* top ✓
+* width ✓
+
+## Traversing
+
+* contents ✓
+* parent ✓
+
+## Patterns
+
+* gradient ✓
+* image ✓
+
+## Manual
+
+* update manual content
+* produce manual as HTML, for website ✓
+
+## Shoes Interfaces
+
+* Shoes CLI ✓
+
+## Packaging
+
+### Packaging Apps
+
+### Packaging Shoes
+
+* package Shoes as `.gem` ✓
+
+
+# shoes-4.0.0-rc1
+
+## Built-in
+
 * Shoes::RELEASE_NAME
 * Shoes::RELEASE_ID
 * Shoes::REVISION
@@ -350,8 +614,6 @@ Note that, in Shoes 3, only `Shoes::Shape` is an actual class
 * package Shoes as `.exe`
 * package Shoes for linux (format yet to be determined: .run/.deb/.rpm ???)
 
-
-# shoes-4.0.0-rc1
 
 # shoes-4.1.0
 
