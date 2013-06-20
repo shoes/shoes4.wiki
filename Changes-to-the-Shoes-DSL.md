@@ -12,5 +12,10 @@ Here's a summary of the changes to the Shoes DSL in Shoes 4
     <td>Wraps values, so that 256 is equivalent to 1, and -1 is equivalent to 255. Likewise, 1.1 is equivalent to 0.1, and -0.1 is equivalent to 0.9.</td>
     <td>Uses the closest valid value, so that 256 is equivalent to 255, and -1 is equivalent to 0. Likewise, 1.1 is equivalent to 1.0, and -0.1 is equivalent to 0.0.</td>
   </tr>
+  <tr>
+    <td>Clickevents on Elements with blocks</td>
+    <td>Elements like oval did not take a block-</td>
+    <td>Elements like oval do take a block and when those elements are clicked, the block is executed.</td>
+  </tr>
   
 </table>
