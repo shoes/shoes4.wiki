@@ -348,11 +348,12 @@ Note that, in Shoes 3, only `Shoes::Shape` is an actual class
 
 ### Elements
 
+Be aware that some of those might be implementation details of the old shoes and therefore not really needed to be implemented.
+
 * Shoes::Canvas
 * Shoes::Effect
 * Shoes::LinkUrl
 * Shoes::Mouse
-* Shoes::Slider
 * Shoes::Search
 
 ### Art
