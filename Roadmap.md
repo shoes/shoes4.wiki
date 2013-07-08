@@ -312,8 +312,8 @@ Note that, in Shoes 3, only `Shoes::Shape` is an actual class
 * scroll
 * state
 * stretch
-* strikecolor
-* strikethrough
+* strikecolor ✓
+* strikethrough ✓
 * variant
 * weight
 * wrap
