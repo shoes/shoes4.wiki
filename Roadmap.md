@@ -308,7 +308,7 @@ Note that, in Shoes 3, only `Shoes::Shape` is an actual class
 * font
 * group
 * kerning
-* rise
+* rise ✓
 * scroll
 * state
 * stretch
