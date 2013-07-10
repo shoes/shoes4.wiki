@@ -14,8 +14,13 @@ Here's a summary of the changes to the Shoes DSL in Shoes 4
   </tr>
   <tr>
     <td>Clickevents on Elements with blocks</td>
-    <td>Elements like oval did not take a block-</td>
+    <td>Elements like oval did not take a block</td>
     <td>Elements like oval do take a block and when those elements are clicked, the block is executed.</td>
+  </tr>
+  <tr>
+    <td>semantics of left/top/width etc. for background changed</td>
+    <td>The behavior was not exactly like described in the manual/as exhibited in CSS.</td>
+    <td>The behavior is modeled after the role model of CSS and like the manual describes it.</td>
   </tr>
   
 </table>
