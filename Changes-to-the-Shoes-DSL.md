@@ -22,5 +22,15 @@ Here's a summary of the changes to the Shoes DSL in Shoes 4
     <td>The behavior was not exactly like described in the manual/as exhibited in CSS.</td>
     <td>The behavior is modeled after the role model of CSS and like the manual describes it.</td>
   </tr>
+  <tr>
+    <td>Emphasis</td>
+    <td>Allows the option of choosing between "normal", "oblique", or "italic" type of emphasis.</td>
+    <td>Takes true/false to set text to be normally italicized or not</td>
+  </tr>
+  <tr>
+    <td>Weight</td>
+    <td>Allows the option of choosing between "ultralight", "light", "normal", "semibold", "bold", "ultrabold", or "heavy" for type of boldness applied</td>
+    <td>Takes true/false to set text to be normally bolded or not</td>
+  </tr>
   
 </table>
