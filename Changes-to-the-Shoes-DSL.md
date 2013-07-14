@@ -32,5 +32,10 @@ Here's a summary of the changes to the Shoes DSL in Shoes 4
     <td>Allows the option of choosing between "ultralight", "light", "normal", "semibold", "bold", "ultrabold", or "heavy" for type of boldness applied</td>
     <td>Takes true/false to set text to be normally bolded or not</td>
   </tr>
+  <tr>
+    <td>Underline</td>
+    <td>Allows providing the options for the style of the underline with the following choices: "none", "single", "double", "low", and "error".</td>
+    <td>Allows providing the options for the style of the underline with the following choices: "none", "single", "double", and "error".</td>
+  </tr>
   
 </table>
