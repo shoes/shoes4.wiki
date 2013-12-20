@@ -1,4 +1,3 @@
-
 On Fri, Dec 20, 2013 at 5:00 AM, Charles Remes <lists@chuckremes.com> wrote:
 I think it might be worth an hour of someone's time to write up some docs (on the wiki?) regarding the recommended way to write specs for Shoes. I sent a PR yesterday with 3 fixes/enhancements that are just begging for proper test coverage but I couldn't figure out how to do it properly. Testing the Shoes classes appears to be impossible since that "backend" is replaced by a mock backend when executing specs. It seems pointless to update the mock backend since it could easily get out of synch with the real class (spec passes because mock is updated but real code fails because the concrete class wasn't updated).
 
@@ -46,4 +45,20 @@ Tobi
 
 ----------------------------------------------------------------------------------------------------
 
-Peter's remarks forthcoming (after initial create)
+On Fri, Dec 20, 2013 at 6:04 AM, Peter Fitzgibbons <peter.fitzgibbons@gmail.com> wrote:
+HI Tobi, Charles,
+
+Yes, this is a topic I've "explained" a couple of times in email and never got around to creating on wiki... until now.  So, my response (below) and this thread is on the wiki : https://github.com/shoes/shoes4/wiki/Specs,-Testing,-and-multi-color-Shoes---A-Primer
+
+When I created the "pluggable" backend, we (Steve and I) discussed how to handle changes to DSL across the multiple backends, especially since the backends could very strongly be completely separate projects.  We need a "gold standard" DSL/API -- White Shoes.
+White Shoes is the "DSL standard" and as you see in the code, it's a Potemkin Village.
+
+So, the Rake routine at this time is : 1. ensure Shoes DSL (as the end-user-developer sees it) complies with the "gold standard" backend - White Shoes.  2. repeat for every backend, exercising the tests on live-gui (when possible).   3. execute the backend's own tests however they are written (the unit-tests of the specific backend).
+
+The complexity here stems from the complexity of the backend-DSL and that the backend cannot be separated (easily) from the hard-dependency upon the computer's graphical UI (SWT for instance).  The second level of complexity stems from giving all backend developers (even on separate projects) a known-good target DSL to implement, and follow for ongoing changes.
+
+I hope that clarifies more than it muddies.  I wore my Galoshes for the above.
+
+Kindest Regards,
+SHOES ON!
+Peter Fitzgibbons
