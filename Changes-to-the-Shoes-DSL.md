@@ -37,5 +37,10 @@ Here's a summary of the changes to the Shoes DSL in Shoes 4
     <td>Allows providing the options for the style of the underline with the following choices: "none", "single", "double", "low", and "error".</td>
     <td>Allows providing the options for the style of the underline with the following choices: "none", "single", "double", and "error".</td>
   </tr>
+  <tr>
+    <td>Button text</td>
+    <td>Buttons have no <code>#text</code> method</td>
+    <td>Buttons have <code>#text</code> method that returns the text displayed on the button</td>
+  </tr>
   
 </table>
