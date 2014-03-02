@@ -42,5 +42,10 @@ Here's a summary of the changes to the Shoes DSL in Shoes 4
     <td>Buttons have no <code>#text</code> method</td>
     <td>Buttons have <code>#text</code> method that returns the text displayed on the button</td>
   </tr>
+  <tr>
+    <td>width/height and margins</td>
+    <td>If an element is asked for its width, it responds with the space it occupies MINUS the margins, e.g. the width of the element alone.</td>
+    <td>If an element is asked for its width, it responds with the space it occupies (own width + margins). If you want to know the space the element alone takes up use element_width/element_height.</td>
+  </tr>
   
 </table>
