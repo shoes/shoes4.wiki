@@ -25,7 +25,7 @@ You want to help out with the development of Shoes 4? Great! You can start off b
 ## What to work on
 You can always check out our [open issues](https://github.com/shoes/shoes4/issues?state=open) and see if you can contribute either by implementing something, discussing something or testing something. Everything helps and every help is highly appreciated!
 
-We frequently have active [pull_requests](https://github.com/shoes/shoes4/pulls) that need to be tested before getting merged into master. Find out more about [[Testing a Pull Request]].
+We frequently have active [pull requests](https://github.com/shoes/shoes4/pulls) that need to be tested before getting merged into master. Find out more about [[Testing a Pull Request]].
 
 If you don't find anything there you can also work on something else. You can check out the [manual](http://shoesrb.com/manual/Hello.html) and see if the described functionality is implemented and if not go ahead and implement it.
 
