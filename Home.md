@@ -50,6 +50,9 @@ If you work on something, please let us know! Make a comment on an issue you are
 
 Don't be afraid to make an early pull request with an incomplete implementation! This is great for discussions, receiving feedback and helping each other.
 
+# Development and Debugging Tools
+Check out some of the [[tools]] you can use to speed up your development, or to debug your code.
+
 # Resources
 This section is meant to help you with some resources regarding some of the main technologies used in the development of Shoes 4.
 
