@@ -13,6 +13,8 @@ There are lots of sample apps in the samples/ directory. To run through them eff
     ...
 
 # Debugging
+
+## Memory leaks
 To help track down memory leaks from SWT objects, require the leak hunter in your app:
 
 ```ruby
