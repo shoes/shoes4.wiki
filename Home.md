@@ -33,14 +33,14 @@ Also you may check out the `samples/` directory - it contains a lot of samples w
 
 ## Project Structure
 The general directory structure of Shoes 4 is as follows:
-* **bin**: contains all the different executables we use - most prominently swt-shoooes
-* **fonts**: surprisingly, some fonts we use
-* **images**: images we use, another surprise!
-* **lib** this is were the real implementation resides. All implementation work should go here. It contains the **shoes** directory. The **shoes** directory contains only the DSL implementation of Shoes 4 - which means that no backend specifics should be used at this level (for example, no java and no swt should be used). The real backend implementation lives in the **swt** sub-folder.
-* **samples**: a variety of samples that should show that a given shoes implementation works as intended. When they all work, we'll be very happy!
-* **spec**: Shoes 4 is written with Test Driven Development (TDD), which means we want to have tests for everything, and these tests (also called specs) go into this directory! The ones for the DSL and common implementation go into the **shoes** directory while the tests for our current backend swt go into the **swt_shoes** directory.
-* **static**: contains static images and text files mainly for the manual.
-* **testing**: a couple of random scripts for testing purposes
+* `bin`: contains development executables for use when running Shoes from source. Each gem has its own `bin` folder as well, which the root `bin` ends up pointing to.
+* `shoes`: implementation of the `shoes` meta-gem. Might go away soon (#956)
+* `shoes-core`: the backend-agnostic, pure Ruby implementation of the Shoes DSL, main executable and backend picker
+* `shoes-swt`: the default, JRuby + SWT based backend
+* `samples`: a variety of samples that should show that a given shoes implementation works as intended. When they all work, we'll be very happy!
+* `*/spec`: Shoes 4 is written with Test Driven Development (TDD), which means we want to have tests for everything, and these tests (also called specs) go into these directories! Each of the gem directories has their own appropriate specs, although they can be run from the top level as well.
+* `benchmark`: scripts for use in performance benchmarking parts of Shoes
+* `tasks`: supporting code for rake tasks
 
 ## Style Guide
 Shoes 4 has a comfortably-fitting [[style guide]]. While it is not laced *too* tightly, it might help you get your footing.
