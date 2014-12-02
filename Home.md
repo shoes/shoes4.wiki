@@ -34,7 +34,7 @@ Also you may check out the `samples/` directory - it contains a lot of samples w
 ## Project Structure
 The general directory structure of Shoes 4 is as follows:
 * `bin`: contains development executables for use when running Shoes from source. Each gem has its own `bin` folder as well, which the root `bin` ends up pointing to.
-* `shoes`: implementation of the `shoes` meta-gem. Might go away soon (#956)
+* `shoes`: implementation of the `shoes` meta-gem. Might go away soon (https://github.com/shoes/shoes4/issues/958)
 * `shoes-core`: the backend-agnostic, pure Ruby implementation of the Shoes DSL, main executable and backend picker
 * `shoes-swt`: the default, JRuby + SWT based backend
 * `samples`: a variety of samples that should show that a given shoes implementation works as intended. When they all work, we'll be very happy!
