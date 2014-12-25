@@ -48,7 +48,7 @@ Here's a summary of the changes to the Shoes DSL in Shoes 4
     <td>If an element is asked for its width, it responds with the space it occupies (own width + margins). If you want to know the space the element alone takes up use element_width/element_height.</td>
   </tr>
   <tr>
-    <td>Arc and star left/top https://github.com/shoes/shoes4/issues/423</td>
+    <td>[Arc and start left/top](https://github.com/shoes/shoes4/issues/423)</td>
     <td>left and top treated as center of element</td>
     <td>left and top treated as left/top of bounding box around element.</td>
   </tr>  
