@@ -66,13 +66,13 @@ So now, we still don't have any window. Let's create one! In SWT, a window is ca
 # Note that we pass it a display.
 shell = Swt::Widgets::Shell.new(display)
 ```
-Nice. Before adding any widget inside, we need to talk about Layouts. In SWT, items are added to elements that are able to carry other elements,
-such as 'Composite', or 'Group'. Those elements are called 'Containers'. Your shell is a container: you can add items to it.
+Nice. Before adding any widgets inside, we need to talk about Layouts. In SWT, items are added to Containers which are able to carry other elements,
+such as 'Composite', or 'Group'. Your shell is a container: you can add items to it.
 
 In SWT, a Layout Manager is responsible for deciding how items are added to a container. There are various Layout managers, and you can find the complete list in the [SWT API](http://help.eclipse.org/indigo/index.jsp?topic=/org.eclipse.platform.doc.isv/reference/api/org/eclipse/swt/widgets/package-summary.html).
 
 What we want to add to our shell is a Label and a Button. Let's use the GridLayout with two columns to do that. As its name implies, the GridLayout will split up your shell into a grid.
-```
+```ruby
 # Each shell requires a layout. It's there to organize the widgets in the shell.
 layout = Swt::Layout::GridLayout.new(2, false)
 shell.setLayout(layout)
@@ -99,13 +99,13 @@ end
 ```
 
 Now let's display the shell:
-
+```ruby
 # Ready to display the shell!
 shell.open
-
+```
 Great! But as it stands, the program won't run... Or at least, it wouldn't stay on screen for long, since there is no infinite loop keeping it on. We need to take care of this.
 
-```
+```ruby
 # We need an event loop now.
 while !shell.isDisposed
 
