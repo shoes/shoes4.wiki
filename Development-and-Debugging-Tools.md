@@ -14,6 +14,18 @@ There are lots of sample apps in the samples/ directory. To run through them eff
 
 # Debugging
 
+## Pry
+
+The development group in Shoe's Gemfile has `pry` and `pry-nav` installed, which should give a solid, basic debugging experience when necessary.
+
+To use this, just add this line where you want to break in the execution of your Shoes app:
+
+```
+binding.pry
+```
+
+If you want to learn more about Pry, start at http://pryrepl.org/
+
 ## Memory leaks
 To help track down memory leaks from SWT objects, require the leak hunter in your app:
 
