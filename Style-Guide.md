@@ -10,3 +10,9 @@ JRuby allows the use of Java-style notation for methods called on Java objects. 
 - `button.disposed?` instead of `button.isDisposed`
 
 **NOTE:** Using Ruby notation sometimes produces surprising results. For example, Swt::Widgets::Composite objects have `#getLayout` and `#setLayout` methods. However, they also have a `#layout` method. This means that `composite.layout` is **not** the same method as `composite.getLayout`.
+
+## Rubocop
+
+[Work is underway](https://github.com/shoes/shoes4/issues/945) to enable [Rubocop](http://batsov.com/rubocop/) on the Shoes project. This will help us to enforce consistent coding practices.
+
+While not yet required by CI, feel free to run `rubocop` from the root directory to see how your changes fare!
