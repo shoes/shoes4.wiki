@@ -9,12 +9,16 @@ Installing Shoes
 
 Starting Shoes
 
+Packaging with Shoes
+
 [[Running with jruby-complete]]
 
 # Developing Shoes
 Contributing to Shoes (CONTRIBUTING.md link?)
 
 [[Style Guide]]
+
+Samples Guide
 
 [[Gem structure]]
 
