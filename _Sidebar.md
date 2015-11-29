@@ -5,16 +5,16 @@
 
 # Running Shoes
 
-Installing Shoes
+[Installing Shoes](https://github.com/shoes/shoes4#installing-shoes-4)
 
-Starting Shoes
+[Running a Shoes App](https://github.com/shoes/shoes4#running-a-shoes-app)
 
-Packaging with Shoes
+[Packaging a Shoes App](https://github.com/shoes/shoes4#packaging-a-shoes-app)
 
 [[Running with jruby-complete]]
 
 # Developing Shoes
-Contributing to Shoes (CONTRIBUTING.md link?)
+[Contributing to Shoes](https://github.com/shoes/shoes4#want-to-contribute)
 
 [[Style Guide]]
 
