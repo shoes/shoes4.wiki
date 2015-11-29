@@ -20,7 +20,7 @@ Samples Guide
 
 [[Gem structure]]
 
-Testing Shoes
+[[Testing Shoes]]
 
 [[Development and Debugging Tools]]
 
