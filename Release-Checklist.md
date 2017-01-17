@@ -1,4 +1,6 @@
-It's handy to be reminded of all the stuff to do before releasing!
+Handy checklists are handy!
+
+## For the Release
 
 * [ ] Run through the samples on all platforms
   * [ ] Mac
@@ -15,5 +17,5 @@ It's handy to be reminded of all the stuff to do before releasing!
 * [ ] Release blog post
 * [ ] :tada: :bell: :triumph:
 
-For the _next_ release
+## For the _Next_ Release
 * [ ] Once finished celebrating, look for gem updates!
