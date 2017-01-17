@@ -13,5 +13,7 @@ It's handy to be reminded of all the stuff to do before releasing!
 * [ ] Release the shoooooooes! (`rake release:all`)
 * [ ] Send message to mailing list
 * [ ] Release blog post
-* [ ] :tada: :bell: :triumph: 
-* [ ] Once finished celebrating, look for gem updates as first thing for next release!
+* [ ] :tada: :bell: :triumph:
+
+For the _next_ release
+* [ ] Once finished celebrating, look for gem updates!
