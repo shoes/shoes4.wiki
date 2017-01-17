@@ -4,7 +4,7 @@ It's handy to be reminded of all the stuff to do before releasing!
   * [ ] Mac
   * [ ] Windows
   * [ ] Linux
-* [ ] Run packaging on all platforms from gem command
+* [ ] Run packaging on all platforms from installed `shoes` command. Ensure jars run on all platforms, app on Mac (currently)
   * [ ] Mac
   * [ ] Windows
   * [ ] Linux
