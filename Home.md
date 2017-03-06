@@ -8,7 +8,7 @@ Shoes 4 is the new version of the shoes DSL (Domain Specific Language) for writi
 
 The goals of Shoes 4 are
 
-* to be almost-fully-compatible with Shoes 3
+* to be [almost-fully-compatible with Shoes 3](https://github.com/shoes/shoes4/wiki/Compatibility-with-Shoes-3)
 * to make [[changes to the Shoes DSL]] in those few cases where it isn't already as wonderful as it could be
 * to separate the DSL from the graphical implementation, so that multiple implementations can "plug in" to the same DSL
 * to establish a "shoes spec" suite of specifications. Any implementation should be able to run the spec suite to verify that `it_behaves_like :shoes`. The spec suite also makes hacking on Shoes 4 easier, because it tells you if your changes have broken anything else.
