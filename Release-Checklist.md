@@ -6,7 +6,7 @@ Handy checklists are handy!
   * [ ] Mac
   * [ ] Windows
   * [ ] Linux
-* [ ] Run packaging on all platforms from installed `shoes` command. Ensure jars run on all platforms, app on Mac (currently)
+* [ ] Run packaging on all platforms from installed `shoes` command. Ensure jars and apps run on all applicable platforms
   * [ ] Mac
   * [ ] Windows
   * [ ] Linux
