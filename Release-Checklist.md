@@ -11,7 +11,7 @@ Handy checklists are handy!
   * [ ] Windows
   * [ ] Linux
 * [ ] Increment version number (edit VERSION and run `rake update_version` to update numbers)
-* [ ] Write release Blog post
+* [ ] Write release blog post
 * [ ] Release the shoooooooes! (`rake release:all`)
 * [ ] Send message to mailing list
 * [ ] Release blog post
