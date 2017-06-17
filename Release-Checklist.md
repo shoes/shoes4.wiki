@@ -12,6 +12,8 @@ Handy checklists are handy!
   * [ ] Linux
 * [ ] Increment version number (edit VERSION and run `rake update_version` to update numbers)
 * [ ] Write release blog post
+* [ ] Merge version/CHANGELOG PR
+* [ ] Release `furoshiki` (if new version needed)
 * [ ] Release the shoooooooes! (`rake release:all`)
 * [ ] Send message to mailing list
 * [ ] Release blog post
