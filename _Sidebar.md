@@ -34,6 +34,12 @@ Samples Guide
 
 [[SWT   JRuby bootstrap guide]]
 
+# Compatibility 
+
+[[Compatibility with Shoes 3]]
+
+[[Changes to the Shoes DSL]]
+
 # Archive
 [[Roadmap]]
 
