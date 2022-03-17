@@ -19,6 +19,15 @@ The reference implementation for Shoes 4 is [SWT](http://www.eclipse.org/swt/)(S
 # Installing Shoes 4
 You should check out the [README](https://github.com/shoes/shoes4/blob/master/README.md) for up to date information about how to install Shoes 4 on your machine and what dependencies are needed.
 
+
+# Getting the Latest Shoes
+
+You can get the latest Shoes for each platform via the following links:
+
+ * [Windows       | x64](https://bit.ly/3KOHgyn)
+ * [Linux         | x64](https://github.com/shoes/shoes4/blob/master/README.md)
+ * [macOS         | x64](https://github.com/shoes/shoes4/blob/master/README.md)
+
 # Getting started with contributing to Shoes 4
 You want to help out with the development of Shoes 4? Great! You can start off by having a look at this tutorial on [davorb's blog](http://blog.davor.se/blog/2012/07/16/contributing-to-shoes4/).
 
